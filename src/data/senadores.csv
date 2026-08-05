@@ -1,0 +1,73 @@
+provincia,nombre,email,voto
+Buenos Aires,Maximiliano Abad,maximiliano.abad@senado.gob.ar,En contra
+Buenos Aires,Eduardo Enrique de Pedro,eduardo.depedro@senado.gob.ar,En contra
+Buenos Aires,Juliana di Tullio,juliana.ditullio@senado.gob.ar,En contra
+Catamarca,Guillermo Eduardo Andrada,guillermo.andrada@senado.gob.ar,En contra
+Catamarca,Lucía Benigna Corpacci,lucia.corpacci@senado.gob.ar,En contra
+Catamarca,Flavio Sergio Fama,flavio.fama@senado.gob.ar,Indeciso
+Chaco,Jorge Milton Capitanich,jorge.capitanich@senado.gob.ar,En contra
+Chaco,Juan Cruz Godoy,juancruz.godoy@senado.gob.ar,A favor
+Chaco,Silvana Lorena Schneider,silvana.schneider@senado.gob.ar,A favor
+Chubut,Andrea Marcela Cristina,andrea.cristina@senado.gob.ar,A favor
+Chubut,Carlos Alberto Linares,carlos.linares@senado.gob.ar,En contra
+Chubut,Edith Elizabeth Terenzi,edith.terenzi@senado.gob.ar,Indeciso
+CABA,Patricia Bullrich,patricia.bullrich@senado.gob.ar,A favor
+CABA,Agustín Aníbal Monteverde,agustin.monteverde@senado.gob.ar,A favor
+CABA,Mariano Recalde,mariano.recalde@senado.gob.ar,En contra
+Corrientes,Carlos Mauricio Espínola,carlos.espinola@senado.gob.ar,Indeciso
+Corrientes,Mercedes Gabriela Valenzuela,mercedes.valenzuela@senado.gob.ar,Indeciso
+Corrientes,Eduardo Alejandro Vischi,eduardo.vischi@senado.gob.ar,Indeciso
+Cordoba,Carmen Alvarez Rivero,carmen.alvarez@senado.gob.ar,A favor
+Cordoba,Luis Alfredo Juez,luis.juez@senado.gob.ar,A favor
+Cordoba,Alejandra María Vigo,alejandra.vigo@senado.gob.ar,En contra
+Entre Rios,Romina María Almeida,romina.almeida@senado.gob.ar,A favor
+Entre Rios,Adán Humberto Bahl,adan.bahl@senado.gob.ar,En contra
+Entre Rios,Joaquín Alberto Benegas Lynch,joaquin.benegaslynch@senado.gob.ar,A favor
+Formosa,María Teresa Margarita González,maria.gonzalez@senado.gob.ar,En contra
+Formosa,José Miguel Ángel Mayans,mayans@senado.gob.ar,En contra
+Formosa,Francisco Manuel Paoltroni,francisco.paoltroni@senado.gob.ar,A favor
+Jujuy,Ezequiel Atauche,ezequiel.atauche@senado.gob.ar,A favor
+Jujuy,Vilma Facunda Bedia,vilma.bedia@senado.gob.ar,A favor
+Jujuy,María Carolina Moises,maria.moises@senado.gob.ar,En contra
+La Pampa,Daniel Pablo Bensusán,daniel.bensusan@senado.gob.ar,En contra
+La Pampa,María Victoria Huala,victoria.huala@senado.gob.ar,A favor
+La Pampa,Daniel Ricardo Kroneberger,daniel.kroneberger@senado.gob.ar,Indeciso
+La Rioja,María Florencia López,florencia.lopez@senado.gob.ar,En contra
+La Rioja,Juan Carlos Pagotto,juan.pagotto@senado.gob.ar,A favor
+La Rioja,Jesús Fernando Rejal,jesus.rejal@senado.gob.ar,En contra
+Mendoza,Anabel Fernández Sagasti,anabel.fernandezsagasti@senado.gob.ar,En contra
+Mendoza,Mariana Juri,mariana.juri@senado.gob.ar,A favor
+Mendoza,Rodolfo Alejandro Suárez,rodolfo.suarez@senado.gob.ar,A favor
+Misiones,Carlos Omar Arce,carlos.arce@senado.gob.ar,Indeciso
+Misiones,Enrique Martín Goerling Lara,martin.goerling@senado.gob.ar,A favor
+Misiones,Sonia Elizabeth Rojas Decut,sonia.rojas@senado.gob.ar,Indeciso
+Neuquen,Mario Pablo Cervi,mario.cervi@senado.gob.ar,A favor
+Neuquen,Julieta Corroza,julieta.corroza@senado.gob.ar,Indeciso
+Neuquen,Nadia Judith Márquez,nadia.marquez@senado.gob.ar,A favor
+Rio Negro,Enzo Paolo Fullone,enzo.fullone@senado.gob.ar,A favor
+Rio Negro,Ana Inés Marks,ana.marks@senado.gob.ar,En contra
+Rio Negro,Martin Ignacio Soria,martin.soria@senado.gob.ar,En contra
+Salta,Gonzalo Guzmán Coraita,gonzalo.guzman@senado.gob.ar,A favor
+Salta,María Emilia Orozco,maria.orozco@senado.gob.ar,A favor
+Salta,Flavia Gabriela Royon,flavia.royon@senado.gob.ar,Indeciso
+San Juan,María Celeste Giménez Navarro,mcgimeneznavarro@senado.gob.ar,En contra
+San Juan,Bruno Antonio Olivera Lucero,bruno.olivera@senado.gob.ar,A favor
+San Juan,Sergio Mauricio Uñac,sergio.unac@senado.gob.ar,En contra
+San Luis,Bartolomé Esteban Abdala,bartolome.abdala@senado.gob.ar,A favor
+San Luis,Ivanna Marcela Arrascaeta,ivanna.arrascaeta@senado.gob.ar,A favor
+San Luis,Fernando Aldo Salino,fernando.salino@senado.gob.ar,En contra
+Santa Cruz,José María Carambia,jose.carambia@senado.gob.ar,Indeciso
+Santa Cruz,Natalia Elena Gadano,natalia.gadano@senado.gob.ar,En contra
+Santa Cruz,Alicia Margarita Antonia Kirchner,alicia.kirchner@senado.gob.ar,En contra
+Santa Fe,Eduardo Horacio Galaretto,eduardo.galaretto@senado.gob.ar,Indeciso
+Santa Fe,Marcelo Néstor Lewandowski,marcelo.lewandowski@senado.gob.ar,En contra
+Santa Fe,Carolina Losada,carolina.losada@senado.gob.ar,Indeciso
+Santiago del Estero,Elia Esther del Carmen Moreno,elia.moreno@senado.gob.ar,En contra
+Santiago del Estero,José Emilio Neder,jose.neder@senado.gob.ar,En contra
+Santiago del Estero,Gerardo Zamora,gerardo.zamora@senado.gob.ar,En contra
+Tierra del Fuego,Agustín Pedro Coto,agustin.coto@senado.gob.ar,A favor
+Tierra del Fuego,Cándida Cristina López,cristina.lopez@senado.gob.ar,En contra
+Tierra del Fuego,María Belén Monte de Oca,belen.montedeoca@senado.gob.ar,A favor
+Tucuman,Beatriz Luisa Avila,beatriz.avila@senado.gob.ar,Indeciso
+Tucuman,Juan Luis Manzur,juan.manzur@senado.gob.ar,En contra
+Tucuman,Sandra Mariela Mendoza,sandra.mendoza@senado.gob.ar,En contra

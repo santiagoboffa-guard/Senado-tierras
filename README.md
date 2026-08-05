@@ -1,36 +1,43 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# La tierra no está en venta
 
-## Getting Started
+Campaña Next.js para escribirle a senadores contra la Ley de Inviolabilidad de la Propiedad Privada.
 
-First, run the development server:
+## Desarrollo
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Actualizar votos (sin backend)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+La fuente editable es el Excel. El sitio lee `src/data/senadores.json`.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. En Excel, editá provincia / nombre / email / voto
+2. **Archivo → Guardar como → CSV UTF-8** (o “CSV delimitado por comas”)
+3. Reemplazá `src/data/senadores.csv` con ese archivo
+4. Corré:
 
-## Learn More
+```bash
+npm run sync-senadores
+```
 
-To learn more about Next.js, take a look at the following resources:
+Eso regenera `senadores.json`. Después commit + deploy (o `npm run dev` para verlo local).
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Votos válidos: `A favor`, `En contra`, `Indeciso` (mayúsculas flexibles).
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Deploy (Vercel)
 
-## Deploy on Vercel
+Conectá el repo en [Vercel](https://vercel.com) o:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```bash
+npx vercel
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+No hace falta configurar variables de entorno.
+
+## Foto interactiva del Senado
+
+1. Guardá la imagen en `public/senado.jpg`
+2. Poné `SENADO_IMAGE_READY = true` en `src/data/senadoHotspots.ts`
+3. Completá `senadoHotspots` con coordenadas en % (`viewBox` 0–100)

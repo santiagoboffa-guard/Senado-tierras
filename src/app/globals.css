@@ -1,49 +1,236 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
 :root {
+  /* Bicentenario / campaña */
+  --bg: #ffffff;
+  --panel: #ffffff;
+  --panel-2: #e8f4fc;
+  --hormigon: #e6e8ec;
+  --line: #c5d0db;
+  --text: #0a1f44;
+  --dim: #4a5d78;
+  --celeste: #6eb5e0;
+  --celeste-deep: #4a9fd8;
+  --azul: #0b3d91;
+  --sol: #f5c518;
+  --sol-bright: #ffd100;
+  /* Semáforo votos: verde = a favor · amarillo = indeciso · rojo = en contra */
+  --favor: #1a7a3c;
+  --favor-bg: #e3f5e9;
+  --contra: #d92b2b;
+  --contra-bg: #fde8e5;
+  --indeciso: #c9a012;
+  --indeciso-bg: #fff8d6;
+  /* Énfasis de alerta (hero) — mismo rojo del semáforo */
+  --alerta: #d92b2b;
+
+  /* shadcn — tema claro Bandera */
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #0a1f44;
+  --card: #ffffff;
+  --card-foreground: #0a1f44;
+  --popover: #ffffff;
+  --popover-foreground: #0a1f44;
+  --primary: #f5c518;
+  --primary-foreground: #0a1f44;
+  --secondary: #e8f4fc;
+  --secondary-foreground: #0a1f44;
+  --muted: #e6e8ec;
+  --muted-foreground: #4a5d78;
+  --accent: #e8f4fc;
+  --accent-foreground: #0b3d91;
+  --destructive: #d92b2b;
+  --border: #c5d0db;
+  --input: #c5d0db;
+  --ring: #4a9fd8;
+  --chart-1: #0b3d91;
+  --chart-2: #f5c518;
+  --chart-3: #d92b2b;
+  --chart-4: #6eb5e0;
+  --chart-5: #4a5d78;
+  --radius: 0.625rem;
+  --sidebar: #e8f4fc;
+  --sidebar-foreground: #0a1f44;
+  --sidebar-primary: #0b3d91;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #ffffff;
+  --sidebar-accent-foreground: #0a1f44;
+  --sidebar-border: #c5d0db;
+  --sidebar-ring: #4a9fd8;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@theme inline {
+  --font-sans: var(--font-montserrat), "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-montserrat), "Montserrat", ui-sans-serif, sans-serif;
+  --font-mono: var(--font-ibm), "IBM Plex Mono", ui-monospace, monospace;
+  --font-display: var(--font-montserrat), "Montserrat", ui-sans-serif, sans-serif;
+  --font-editorial: var(--font-fraunces), "Fraunces", ui-serif, Georgia, serif;
+
+  --color-favor: var(--favor);
+  --color-favor-bg: var(--favor-bg);
+  --color-contra: var(--contra);
+  --color-contra-bg: var(--contra-bg);
+  --color-indeciso: var(--indeciso);
+  --color-indeciso-bg: var(--indeciso-bg);
+  --color-alerta: var(--alerta);
+  --color-celeste: var(--celeste);
+  --color-celeste-deep: var(--celeste-deep);
+  --color-azul: var(--azul);
+  --color-sol: var(--sol);
+  --color-hormigon: var(--hormigon);
+
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+    box-sizing: border-box;
+  }
+
+  html {
+    margin: 0;
+    padding: 0;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    margin: 0;
+    padding: 0;
+    line-height: 1.5;
+    overflow-x: hidden;
+  }
+
+  a {
+    color: inherit;
+  }
+
+  button,
+  input,
+  select {
+    font: inherit;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
   }
 }
 
-html {
-  height: 100%;
+/* Mural geométrico de fondo */
+.mural-geo {
+  background-color: var(--background);
+  background-image:
+    radial-gradient(circle at 92% 8%, rgba(110, 181, 224, 0.22), transparent 28%),
+    radial-gradient(circle at 8% 72%, rgba(245, 197, 24, 0.12), transparent 26%),
+    repeating-linear-gradient(
+      -18deg,
+      transparent,
+      transparent 48px,
+      rgba(110, 181, 224, 0.07) 48px,
+      rgba(110, 181, 224, 0.07) 49px
+    ),
+    linear-gradient(180deg, #e8f4fc 0%, #ffffff 42%, #ffffff 100%);
 }
 
-html,
-body {
-  max-width: 100vw;
-  overflow-x: hidden;
+.label-tech {
+  font-family: var(--font-montserrat), "Montserrat", sans-serif;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
 }
 
-body {
-  min-height: 100%;
-  display: flex;
-  flex-direction: column;
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+.font-editorial {
+  font-family: var(--font-fraunces), "Fraunces", ui-serif, Georgia, serif;
 }
 
-* {
-  box-sizing: border-box;
-  padding: 0;
-  margin: 0;
+@keyframes hero-rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
-a {
-  color: inherit;
-  text-decoration: none;
+@keyframes sol-in {
+  from {
+    opacity: 0;
+    transform: scale(0.92) rotate(-6deg);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
 }
 
-@media (prefers-color-scheme: dark) {
-  html {
-    color-scheme: dark;
+.animate-hero-rise {
+  animation: hero-rise 0.7s ease-out both;
+}
+
+.animate-sol-in {
+  animation: sol-in 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.1s both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-hero-rise,
+  .animate-sol-in {
+    animation: none;
+  }
+}
+
+/* Evita zoom automático de iOS en focus */
+@media (max-width: 720px) {
+  input,
+  select,
+  textarea {
+    font-size: 16px !important;
   }
 }
